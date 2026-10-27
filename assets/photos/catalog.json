@@ -1,0 +1,484 @@
+[
+  {
+    "file": "wall_jiayuguan.png",
+    "tags": [
+      "китай",
+      "великая китайская стена",
+      "пустыня",
+      "горы",
+      "путь",
+      "древность"
+    ],
+    "description": "Великая стена уходит вдаль через пустыню, горы на горизонте (1875)",
+    "crop": "20,200,850,700",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_as_It_Appears_near_the_Fort_at_Jiayuguan,_Gansu_Province,_China,_1875_WDL2068.png",
+    "license": "Public domain"
+  },
+  {
+    "file": "wall_pagoda.jpg",
+    "tags": [
+      "китай",
+      "пагода",
+      "храм",
+      "башня",
+      "архитектура",
+      "мудрость"
+    ],
+    "description": "Пагода на Великой стене в Шаньхайгуане, вертикальный кадр",
+    "crop": "40,40,780,1460",
+    "source": "https://commons.wikimedia.org/wiki/File:China_-_(Pagoda)_on_the_Great_Wall_at_Shan-Hai-Kwan_LCCN2003653912.jpg",
+    "license": "Public domain"
+  },
+  {
+    "file": "wall_zhangjiakou.png",
+    "tags": [
+      "китай",
+      "великая китайская стена",
+      "горы",
+      "дерево",
+      "природа"
+    ],
+    "description": "Стена в горах и дерево на переднем плане, круглый кадр (1874)",
+    "crop": "275,255,430,430",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_near_Zhangjiakou,_Hebei_Province,_China,_1874_WDL2126.png",
+    "license": "Public domain"
+  },
+  {
+    "file": "einstein.jpg",
+    "tags": [
+      "эйнштейн",
+      "наука",
+      "гений",
+      "портрет"
+    ],
+    "description": "Альберт Эйнштейн, 1921",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "ford.jpg",
+    "tags": [
+      "форд",
+      "генри форд",
+      "бизнес",
+      "автомобили",
+      "портрет"
+    ],
+    "description": "Генри Форд, 1919",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "edison.jpg",
+    "tags": [
+      "эдисон",
+      "изобретатель",
+      "упорство",
+      "портрет"
+    ],
+    "description": "Томас Эдисон",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+    "license": "Public domain",
+    "focusY": 0.2
+  },
+  {
+    "file": "tesla.jpg",
+    "tags": [
+      "тесла",
+      "изобретатель",
+      "гений",
+      "портрет"
+    ],
+    "description": "Никола Тесла, 1890",
+    "crop": "58,90,530,820",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_by_Sarony_c1885.jpg",
+    "license": "Public domain",
+    "focusY": 0.33
+  },
+  {
+    "file": "franklin.jpg",
+    "tags": [
+      "франклин",
+      "деньги",
+      "время",
+      "портрет"
+    ],
+    "description": "Бенджамин Франклин",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_after_Joseph_Siffred_Duplessis.jpg",
+    "license": "Public domain",
+    "focusY": 0.33
+  },
+  {
+    "file": "lincoln.jpg",
+    "tags": [
+      "линкольн",
+      "лидерство",
+      "портрет"
+    ],
+    "description": "Авраам Линкольн, 1863",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg",
+    "license": "Public domain",
+    "focusY": 0.25
+  },
+  {
+    "file": "roosevelt.jpg",
+    "tags": [
+      "рузвельт",
+      "лидерство",
+      "действие",
+      "портрет"
+    ],
+    "description": "Теодор Рузвельт",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "carnegie.jpg",
+    "tags": [
+      "карнеги",
+      "бизнес",
+      "богатство",
+      "портрет"
+    ],
+    "description": "Эндрю Карнеги",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrew_Carnegie,_three-quarter_length_portrait,_seated,_facing_slightly_left,_1913.jpg",
+    "license": "Public domain",
+    "focusY": 0.18
+  },
+  {
+    "file": "rockefeller.jpg",
+    "tags": [
+      "рокфеллер",
+      "бизнес",
+      "деньги",
+      "портрет"
+    ],
+    "description": "Джон Рокфеллер",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_J._D._Rockefeller.jpg",
+    "license": "Public domain",
+    "focusY": 0.2
+  },
+  {
+    "file": "twain.jpg",
+    "tags": [
+      "марк твен",
+      "писатель",
+      "юмор",
+      "портрет"
+    ],
+    "description": "Марк Твен, 1907",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "laozi.jpg",
+    "tags": [
+      "лао-цзы",
+      "китай",
+      "дао",
+      "мудрость"
+    ],
+    "description": "Лао-цзы на быке",
+    "crop": "37,68,852,1552",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg",
+    "license": "Public domain",
+    "focusY": 0.45
+  },
+  {
+    "file": "musashi.jpg",
+    "tags": [
+      "мусаси",
+      "япония",
+      "самурай",
+      "путь",
+      "дисциплина"
+    ],
+    "description": "Миямото Мусаси, автопортрет",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Miyamoto_Musashi_Self-Portrait.jpg",
+    "license": "Public domain",
+    "focusY": 0.12
+  },
+  {
+    "file": "jp_fuji.jpg",
+    "tags": [
+      "япония",
+      "фудзи",
+      "гора",
+      "цель",
+      "вершина"
+    ],
+    "description": "Гора Фудзи",
+    "crop": "33,25,747,566",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuji-yama_in_all_the_glory_of_its_majestic_height,_Japan.jpg",
+    "license": "Public domain",
+    "focusY": 0.4
+  },
+  {
+    "file": "parthenon.jpg",
+    "tags": [
+      "греция",
+      "античность",
+      "колонны",
+      "парфенон"
+    ],
+    "description": "Парфенон",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodwell_Parthenon_2.jpg",
+    "license": "Public domain"
+  },
+  {
+    "file": "empire_workers.jpg",
+    "tags": [
+      "работа",
+      "стройка",
+      "риск",
+      "труд",
+      "амбиции"
+    ],
+    "description": "Строители Эмпайр-стейт-билдинг (Льюис Хайн)",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_MET_DP106404.jpg",
+    "license": "CC0",
+    "focusY": 0.55
+  },
+  {
+    "file": "napoleon.jpg",
+    "tags": [
+      "наполеон",
+      "лидерство",
+      "амбиции",
+      "портрет"
+    ],
+    "description": "Наполеон Бонапарт (Давид)",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "focusY": 0.2
+  },
+  {
+    "file": "seneca.jpg",
+    "tags": [
+      "сенека",
+      "стоицизм",
+      "античность",
+      "философия"
+    ],
+    "description": "Бюст Сенеки",
+    "crop": "51,75,1178,1732",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Pseudo-Seneca_MET_DP359039.jpg",
+    "license": "CC0",
+    "focusY": 0.4
+  },
+  {
+    "file": "aurelius.jpg",
+    "tags": [
+      "марк аврелий",
+      "стоицизм",
+      "античность",
+      "философия"
+    ],
+    "description": "Бюст Марка Аврелия",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Head_Marcus_Aurelius_archmus_Heraklion.jpg",
+    "license": "CC0",
+    "focusY": 0.4
+  },
+  {
+    "file": "socrates.jpg",
+    "tags": [
+      "сократ",
+      "философия",
+      "античность",
+      "мудрость"
+    ],
+    "description": "Бюст Сократа",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "aristotle.jpg",
+    "tags": [
+      "аристотель",
+      "философия",
+      "античность",
+      "мудрость"
+    ],
+    "description": "Бюст Аристотеля",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "confucius.jpg",
+    "tags": [
+      "конфуций",
+      "китай",
+      "мудрость",
+      "философия"
+    ],
+    "description": "Конфуций",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "jp_monk.jpg",
+    "tags": [
+      "япония",
+      "монах",
+      "буддизм",
+      "мудрость",
+      "спокойствие"
+    ],
+    "description": "Японский монах, XIX в.",
+    "crop": "47,63,836,1124",
+    "source": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_36_Buddhist_Priest.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "jp_sakura.jpg",
+    "tags": [
+      "япония",
+      "сакура",
+      "красота",
+      "время"
+    ],
+    "description": "Сакура на холме Ноге (Тамамура Кодзабуро)",
+    "crop": "51,40,1178,916",
+    "source": "https://commons.wikimedia.org/wiki/File:Noge_Yama_Cherry_Blossoms_by_Tamamura_Kozaburo,_Honolulu_Museum_of_Art.JPG",
+    "license": "Public domain"
+  },
+  {
+    "file": "jp_temple.jpg",
+    "tags": [
+      "япония",
+      "храм",
+      "архитектура",
+      "спокойствие"
+    ],
+    "description": "Храм в Японии",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sensoji_temple_meiji_era_monochrome1910.jpg",
+    "license": "Public domain"
+  },
+  {
+    "file": "colosseum.jpg",
+    "tags": [
+      "рим",
+      "античность",
+      "колизей",
+      "империя"
+    ],
+    "description": "Колизей, Рим",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Coliseum,_Rome,_Italy-LCCN2001700940.jpg",
+    "license": "Public domain"
+  },
+  {
+    "file": "model_t.jpg",
+    "tags": [
+      "автомобиль",
+      "форд",
+      "бизнес",
+      "история",
+      "тачки"
+    ],
+    "description": "Ford Model T",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_T_Jon_Sullivan.jpg",
+    "license": "Public domain",
+    "focusY": 0.6
+  },
+  {
+    "file": "boxing.jpg",
+    "tags": [
+      "бокс",
+      "борьба",
+      "спорт",
+      "сила",
+      "дисциплина"
+    ],
+    "description": "Боксёрский поединок",
+    "crop": "38,59,1204,1857",
+    "source": "https://commons.wikimedia.org/wiki/File:Jack_Johnson_boxer.jpg",
+    "license": "Public domain",
+    "focusY": 0.2
+  },
+  {
+    "file": "kremlin.jpg",
+    "tags": [
+      "москва",
+      "кремль",
+      "россия",
+      "история",
+      "город"
+    ],
+    "description": "Москва, набережная и Кремль",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Moskva_riverfront.jpg",
+    "license": "Public domain"
+  },
+  {
+    "file": "tolstoy.jpg",
+    "tags": [
+      "толстой",
+      "писатель",
+      "россия",
+      "портрет"
+    ],
+    "description": "Лев Толстой, 1897",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1897,_black_and_white,_37767u.jpg",
+    "license": "Public domain",
+    "focusY": 0.35
+  },
+  {
+    "file": "dostoevsky.jpg",
+    "tags": [
+      "достоевский",
+      "писатель",
+      "россия",
+      "портрет"
+    ],
+    "description": "Фёдор Достоевский (портрет Перова, 1872)",
+    "crop": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "focusY": 0.3
+  },
+  {
+    "file": "nyc_flatiron.jpg",
+    "tags": [
+      "нью-йорк",
+      "город",
+      "бизнес",
+      "небоскрёб",
+      "амбиции",
+      "успех"
+    ],
+    "description": "Флэтайрон-билдинг, Нью-Йорк, ок. 1903",
+    "crop": "38,50,1204,1566",
+    "source": "https://commons.wikimedia.org/wiki/File:Flatiron_Building_NYC_c1903.jpg",
+    "license": "Public domain",
+    "focusY": 0.45
+  }
+]
