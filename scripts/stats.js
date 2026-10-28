@@ -1,12 +1,10 @@
 // Сбор статистики: просмотры и реакции — с публичной страницы t.me/s/<канал>,
-// комментарии — через getUpdates бота (бот должен быть админом в группе обсуждений).
+// комментарии — через scripts/comments.js (бот должен быть админом в группе обсуждений).
 // node scripts/stats.js           — обновить data/posts.json и вывести отчёт по рубрикам
 // node scripts/stats.js --json    — отчёт в JSON
-const fs = require('fs');
-const path = require('path');
-const { DATA, CHANNEL_SLUG, tg, readPosts, writePosts, args } = require('./lib');
+const { CHANNEL_SLUG, readPosts, writePosts, args } = require('./lib');
+const { collect: collectComments } = require('./comments');
 
-const COMMENTS_FILE = path.join(DATA, 'comments.json');
 const COMMENT_WEIGHT = 3; // комментарий ценнее реакции
 const MATURE_HOURS = 24;  // раньше суток пост ещё набирает просмотры
 
@@ -46,32 +44,6 @@ async function scrapeChannel(minId) {
     before = oldest;
   }
   return all;
-}
-
-async function collectComments() {
-  const store = fs.existsSync(COMMENTS_FILE) ? JSON.parse(fs.readFileSync(COMMENTS_FILE, 'utf8')) : { offset: 0, counts: {}, samples: {} };
-  if (!process.env.TELEGRAM_BOT_TOKEN) return store;
-  try {
-    for (;;) {
-      const updates = await tg('getUpdates', { offset: store.offset, limit: 100, timeout: 0, allowed_updates: ['message'] });
-      if (!updates.length) break;
-      for (const u of updates) {
-        store.offset = u.update_id + 1;
-        const msg = u.message;
-        const parent = msg && msg.reply_to_message;
-        if (!parent || !parent.is_automatic_forward) continue;
-        const postId = parent.forward_origin && parent.forward_origin.message_id;
-        if (!postId) continue;
-        store.counts[postId] = (store.counts[postId] || 0) + 1;
-        if (msg.text) (store.samples[postId] = store.samples[postId] || []).push(msg.text.slice(0, 200));
-      }
-    }
-  } catch (e) {
-    console.error('Комментарии не собраны:', e.message);
-  }
-  fs.mkdirSync(DATA, { recursive: true });
-  fs.writeFileSync(COMMENTS_FILE, JSON.stringify(store, null, 2), 'utf8');
-  return store;
 }
 
 function median(arr) {
