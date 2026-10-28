@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "message_id": 901,
+    "message_ids": [
+      901
+    ],
+    "date": "2026-10-28T12:15:01.866Z",
+    "rubric": "talk",
+    "topic": "Новый формат и цели на год",
+    "has_image": true,
+    "photo": "wall_jiayuguan.png",
+    "length": 679,
+    "preview": "Мажорка, у нас новый формат 🔥\n\nТеперь каждую среду и воскресенье в 15:15 здесь будут выходить посты про то, как расти: ",
+    "views": 1,
+    "reactions": 0,
+    "comments": 0,
+    "score": 0,
+    "mature": false
+  }
+]
