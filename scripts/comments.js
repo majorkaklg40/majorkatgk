@@ -10,7 +10,7 @@
 //   handled  — { "chat:message": "replied" | "skipped" }
 const fs = require('fs');
 const path = require('path');
-const { DATA, tg } = require('./lib');
+const { DATA, CHANNEL, tg } = require('./lib');
 
 const FILE = path.join(DATA, 'comments.json');
 const SAMPLES_PER_POST = 20;
@@ -37,9 +37,10 @@ function postIdOf(store, msg) {
 async function collect() {
   const store = load();
   if (!process.env.TELEGRAM_BOT_TOKEN) return store;
-  let me;
+  let me, channelId;
   try {
     me = await tg('getMe');
+    channelId = (await tg('getChat', { chat_id: CHANNEL })).id;
     for (;;) {
       const updates = await tg('getUpdates', { offset: store.offset, limit: 100, timeout: 0, allowed_updates: ['message'] });
       if (!updates.length) break;
@@ -51,7 +52,12 @@ async function collect() {
           store.threads[msg.message_id] = msg.forward_origin.message_id;
           continue;
         }
-        if (msg.sender_chat || !msg.from || msg.from.is_bot) continue; // сам канал, админ от имени канала, боты
+        // пропускаем наш канал (и админов, пишущих от его имени) и ботов;
+        // подписчики, которые комментируют от имени своего канала, — нормальные комментаторы
+        const asChannel = msg.sender_chat && msg.sender_chat.id !== msg.chat.id;
+        if (asChannel && msg.sender_chat.id === channelId) continue;
+        if (msg.sender_chat && !asChannel) continue; // анонимный админ группы
+        if (!asChannel && (!msg.from || msg.from.is_bot)) continue;
         const postId = postIdOf(store, msg);
         if (!postId) continue;
         const text = msg.text || msg.caption || '';
@@ -67,9 +73,10 @@ async function collect() {
           message_id: msg.message_id,
           post_id: postId,
           date: new Date(msg.date * 1000).toISOString(),
-          from: [msg.from.first_name, msg.from.last_name].filter(Boolean).join(' '),
-          username: msg.from.username || '',
-          user_id: msg.from.id,
+          from: asChannel ? msg.sender_chat.title : [msg.from.first_name, msg.from.last_name].filter(Boolean).join(' '),
+          username: (asChannel ? msg.sender_chat.username : msg.from.username) || '',
+          user_id: asChannel ? msg.sender_chat.id : msg.from.id,
+          as_channel: Boolean(asChannel),
           text: text.slice(0, 1000),
           kind: msg.text ? 'text' : msg.sticker ? 'sticker' : msg.photo ? 'photo' : msg.voice ? 'voice' : msg.video_note ? 'video_note' : 'other',
           // кому отвечает: посту, нашему боту или другому подписчику

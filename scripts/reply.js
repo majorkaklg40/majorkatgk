@@ -2,7 +2,8 @@
 // node scripts/reply.js --list                         — собрать новые комментарии и показать, кто ждёт ответа (JSON)
 // node scripts/reply.js --id 123 --text "Брат, по делу"  — ответить на комментарий 123 [--dry — только показать]
 // node scripts/reply.js --skip 123 [--reason "спам"]    — пропустить комментарий без ответа
-const { tg, readPosts, args } = require('./lib');
+// node scripts/reply.js --link "https://t.me/kalugamajorka/901?comment=45" --text "..." — ответ по ссылке на комментарий
+const { CHANNEL, tg, readPosts, args } = require('./lib');
 const { collect, load, save } = require('./comments');
 
 const SENT_KEEP = 40; // сколько последних ответов помнить, чтобы не повторяться
@@ -56,6 +57,19 @@ function done(store, c, status, extra = {}) {
     console.log(`Ответ отправлен ${c.from} (${c.message_id})`);
     return;
   }
-  console.error('Нужно: --list | --id <id> --text "<ответ>" [--dry] | --skip <id> [--reason]');
+  if (a.link && typeof a.text === 'string') {
+    // ответ по ссылке на комментарий: https://t.me/<канал>/<пост>?comment=<id> или https://t.me/c/<chat>/<id>
+    const m = String(a.link).match(/[?&]comment=(\d+)/) || String(a.link).match(/t\.me\/c\/\d+\/(?:\d+\/)?(\d+)/);
+    if (!m) throw new Error('не понял ссылку на комментарий');
+    const chat = (await tg('getChat', { chat_id: CHANNEL })).linked_chat_id;
+    if (a.dry) { console.log(`[dry] → чат ${chat}, сообщение ${m[1]}\n${a.text}`); return; }
+    await tg('sendMessage', { chat_id: chat, text: a.text, reply_parameters: { message_id: Number(m[1]) }, link_preview_options: { is_disabled: true } });
+    store.handled[`${chat}:${m[1]}`] = 'replied';
+    store.sent = [...(store.sent || []), { date: new Date().toISOString(), to: Number(m[1]), text: a.text }].slice(-SENT_KEEP);
+    save(store);
+    console.log(`Ответ отправлен на комментарий ${m[1]}`);
+    return;
+  }
+  console.error('Нужно: --list | --id <id> --text "<ответ>" [--dry] | --skip <id> [--reason] | --link <ссылка> --text "<ответ>"');
   process.exit(1);
 })().catch(e => { console.error('Ошибка:', e.message); process.exit(1); });
