@@ -11,10 +11,28 @@
     "photo": "wall_jiayuguan.png",
     "length": 679,
     "preview": "Мажорка, у нас новый формат 🔥\n\nТеперь каждую среду и воскресенье в 15:15 здесь будут выходить посты про то, как расти: ",
-    "views": 132,
-    "reactions": 27,
+    "views": 218,
+    "reactions": 29,
     "comments": 1,
-    "score": 22.73,
+    "score": 14.68,
+    "mature": true
+  },
+  {
+    "message_id": 903,
+    "message_ids": [
+      903
+    ],
+    "date": "2026-11-01T12:15:04.417Z",
+    "rubric": "practice",
+    "topic": "Первая машина: путь и совет",
+    "has_image": true,
+    "photo": "",
+    "length": 961,
+    "preview": "Первая машина: путь от «хочу» до ключей 🚗\n\nОтвет на комментарий «Купить первую машину» — разбираем по шагам.\n\n1. Посчит",
+    "views": 1,
+    "reactions": 0,
+    "comments": 0,
+    "score": 0,
     "mature": false
   }
 ]
