@@ -11,10 +11,10 @@
     "photo": "wall_jiayuguan.png",
     "length": 679,
     "preview": "Мажорка, у нас новый формат 🔥\n\nТеперь каждую среду и воскресенье в 15:15 здесь будут выходить посты про то, как расти: ",
-    "views": 218,
+    "views": 284,
     "reactions": 29,
     "comments": 1,
-    "score": 14.68,
+    "score": 11.27,
     "mature": true
   },
   {
@@ -29,10 +29,27 @@
     "photo": "",
     "length": 961,
     "preview": "Первая машина: путь от «хочу» до ключей 🚗\n\nОтвет на комментарий «Купить первую машину» — разбираем по шагам.\n\n1. Посчит",
-    "views": 1,
-    "reactions": 0,
+    "views": 188,
+    "reactions": 18,
+    "comments": 2,
+    "score": 10.39,
+    "mature": true
+  },
+  {
+    "message_id": 904,
+    "message_ids": [
+      904
+    ],
+    "date": "2026-11-04T20:29:04.777Z",
+    "rubric": "business_idea",
+    "topic": "Скупка техники с нуля",
+    "has_image": false,
+    "photo": "",
+    "length": 1080,
+    "preview": "Сначала извинюсь 🙏\nСегодняшний пост задержался: был технический сбой, уже всё починили. Держи обещанный разбор.\n\nКак от",
+    "views": null,
+    "reactions": null,
     "comments": 0,
-    "score": 0,
-    "mature": false
+    "score": null
   }
 ]
