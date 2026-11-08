@@ -11,10 +11,10 @@
     "photo": "wall_jiayuguan.png",
     "length": 679,
     "preview": "Мажорка, у нас новый формат 🔥\n\nТеперь каждую среду и воскресенье в 15:15 здесь будут выходить посты про то, как расти: ",
-    "views": 284,
+    "views": 360,
     "reactions": 29,
     "comments": 1,
-    "score": 11.27,
+    "score": 9.5,
     "mature": true
   },
   {
@@ -29,10 +29,10 @@
     "photo": "",
     "length": 961,
     "preview": "Первая машина: путь от «хочу» до ключей 🚗\n\nОтвет на комментарий «Купить первую машину» — разбираем по шагам.\n\n1. Посчит",
-    "views": 188,
+    "views": 315,
     "reactions": 18,
     "comments": 2,
-    "score": 10.39,
+    "score": 7.62,
     "mature": true
   },
   {
@@ -47,9 +47,28 @@
     "photo": "",
     "length": 1080,
     "preview": "Сначала извинюсь 🙏\nСегодняшний пост задержался: был технический сбой, уже всё починили. Держи обещанный разбор.\n\nКак от",
-    "views": null,
-    "reactions": null,
+    "views": 224,
+    "reactions": 19,
+    "comments": 3,
+    "score": 10.54,
+    "mature": true
+  },
+  {
+    "message_id": 906,
+    "message_ids": [
+      906
+    ],
+    "date": "2026-11-08T12:15:03.852Z",
+    "rubric": "list",
+    "topic": "Выбор первой машины",
+    "has_image": false,
+    "photo": "",
+    "length": 1588,
+    "preview": "Какую машину брать первой: разбор без воды 🚗\nВопрос от «Oris Калуга». Разбираю по схеме, в конце — живой пример расчёта",
+    "views": 1,
+    "reactions": 0,
     "comments": 0,
-    "score": null
+    "score": 0,
+    "mature": false
   }
 ]
