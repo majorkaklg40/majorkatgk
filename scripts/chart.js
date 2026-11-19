@@ -8,6 +8,7 @@
 //   "bars": [{ "x": "1", "y": 7000 }, ...],  // столбцы слева направо, последний подсвечивается
 //   "lines": [{ "y": 45000, "text": "1 месяц расходов" }],  // пунктирные ориентиры
 //   "xcaption": "месяцы",                    // подпись под осью
+//   "values": true,                          // подписать значение над каждым столбцом
 //   "footer": "Вывод одной строкой"          // крупно под графиком
 // }
 const fs = require('fs');
@@ -94,10 +95,19 @@ for (const l of s.lines || []) {
   ctx.fillStyle = WHITE; ctx.fillText(txt, left + 6, ly - 16);
 }
 
-// значение последнего столбца
-const last = s.bars[n - 1];
-ctx.font = '40px Main'; ctx.fillStyle = WHITE; ctx.textAlign = 'right';
-ctx.fillText(`${fmt(last.y)}${unit}`, right, Y(last.y) - 20);
+// значения: "values": true — над каждым столбцом (для 3–6 столбцов), иначе только у последнего
+if (s.values) {
+  ctx.textAlign = 'center';
+  s.bars.forEach((b, i) => {
+    ctx.font = i === n - 1 ? '40px Main' : '34px SansBold';
+    ctx.fillStyle = i === n - 1 ? WHITE : GREY;
+    ctx.fillText(`${fmt(b.y)}${unit}`, left + i * (bw + gap) + bw / 2, Y(b.y) - 20);
+  });
+} else {
+  const last = s.bars[n - 1];
+  ctx.font = '40px Main'; ctx.fillStyle = WHITE; ctx.textAlign = 'right';
+  ctx.fillText(`${fmt(last.y)}${unit}`, right, Y(last.y) - 20);
+}
 ctx.textAlign = 'left';
 
 // ось
