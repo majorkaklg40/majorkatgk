@@ -6,5 +6,17 @@
     "rubric": "fact",
     "topic": "Премиум-машины: цена и накопление",
     "image": "images/2026-11-22_1515.png"
+  },
+  {
+    "date": "2026-12-02",
+    "at": "15:15",
+    "text": "drafts/2026-12-02_1515.html",
+    "rubric": "business_idea",
+    "topic": "Где бизнес теряет клиентов",
+    "image": "images/2026-12-02_1515.png",
+    "photo": "nyc_flatiron.jpg",
+    "approved": true,
+    "text_sha256": "0f85a23998f295caed406878df26d6bfdbf571fafeb7728bff97c4796984685",
+    "image_sha256": "7789875dbfdcbc3172b74cfb9558137356f596c450b16deab3ae56c383ad57e6"
   }
 ]
