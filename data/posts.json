@@ -123,5 +123,23 @@
     "reactions": null,
     "comments": 0,
     "score": null
+  },
+  {
+    "message_id": 921,
+    "message_ids": [
+      920,
+      921
+    ],
+    "date": "2026-12-10T10:23:47.438Z",
+    "rubric": "list",
+    "topic": "Подработка во время учёбы",
+    "has_image": true,
+    "photo": "",
+    "length": 2944,
+    "preview": "Как заработать в 14–20 лет, пока учишься?\n\nПредставь, что у тебя свободны вторник и четверг после учёбы. Уже с этим можн",
+    "views": null,
+    "reactions": null,
+    "comments": 0,
+    "score": null
   }
 ]
