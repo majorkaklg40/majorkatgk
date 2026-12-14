@@ -141,5 +141,22 @@
     "reactions": null,
     "comments": 0,
     "score": null
+  },
+  {
+    "message_id": 922,
+    "message_ids": [
+      922
+    ],
+    "date": "2026-12-14T06:40:02.394Z",
+    "rubric": "talk",
+    "topic": "Как начать разбираться в криптоторговле",
+    "has_image": false,
+    "photo": "",
+    "length": 1749,
+    "preview": "Первые деньги на криптобирже. Как понять, что ты в плюсе?\n\nПод постом о подработке подписчик рассказал, что первые деньг",
+    "views": null,
+    "reactions": null,
+    "comments": 0,
+    "score": null
   }
 ]
