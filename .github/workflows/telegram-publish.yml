@@ -1,9 +1,9 @@
 name: MAJORKA KALUGA — публикация в Telegram
 
 on:
-  schedule:
-    # 15:08 and 15:18 Moscow time. The script starts sending at 15:15.
-    - cron: '8,18 12 * * 0,3'
+  # Публикация по расписанию приостановлена.
+  # schedule:
+  #   - cron: '8,18 12 * * 0,3'
   workflow_dispatch:
 
 permissions:
